@@ -1,0 +1,11 @@
+{
+  "home":       {"en": "",                 "sw": ""},
+  "about":      {"en": "about",            "sw": "kuhusu"},
+  "programmes": {"en": "programmes",       "sw": "programu"},
+  "case":       {"en": "case-for-support", "sw": "kwa-nini-uwekeze"},
+  "give":       {"en": "invest",           "sw": "toa-mchango"},
+  "brick":      {"en": "buy-a-brick",      "sw": "nunua-toofali"},
+  "news":       {"en": "news",             "sw": "habari"},
+  "partners":   {"en": "partners",         "sw": "washirika"},
+  "contact":    {"en": "contact",          "sw": "wasiliana"}
+}

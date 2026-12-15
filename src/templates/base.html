@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="{{ lang }}">
+{% include "partials/head.html" %}
+<body data-lang="{{ lang }}" data-page="{{ page }}">
+  {% include "partials/skip-link.html" %}
+  {% include "partials/draft-banner.html" %}
+  {% include "partials/header.html" %}
+  <main id="main">
+    {% block content %}{% endblock %}
+  </main>
+  {% include "partials/footer.html" %}
+  <script type="module" src="/scripts/main.js"></script>
+</body>
+</html>

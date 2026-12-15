@@ -1,0 +1,8 @@
+<nav class="nav" id="primaryNav" aria-label="{{ t.nav_primary }}">
+  {% for item in nav %}
+    <a href="{{ url(item.route) }}"
+       {% if item.route == page %}aria-current="page"{% endif %}>
+      {{ t['nav_' + item.route] }}
+    </a>
+  {% endfor %}
+</nav>

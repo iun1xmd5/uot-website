@@ -1,0 +1,47 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/uot-logo.jpeg" alt="" width="52" height="52">
+        <p>{{ t.footer_blurb }}</p>
+      </div>
+
+      <div>
+        <h4>{{ t.footer_explore }}</h4>
+        <ul>
+          {% for item in nav %}
+            {% if item.route in ['about', 'programmes', 'case', 'news'] %}
+              <li><a href="{{ url(item.route) }}">{{ t['nav_' + item.route] }}</a></li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div>
+        <h4>{{ t.footer_give }}</h4>
+        <ul>
+          {% for item in nav %}
+            {% if item.route in ['give', 'brick', 'partners', 'contact'] %}
+              <li><a href="{{ url(item.route) }}">{{ t['nav_' + item.route] }}</a></li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div>
+        <h4>{{ t.footer_contact }}</h4>
+        <ul>
+          <li>P.O. Box 229, Tarime, Mara</li>
+          <li><a href="mailto:info@uot.act.tz">info@uot.act.tz</a></li>
+          <li><a href="mailto:resource@uot.act.tz">resource@uot.act.tz</a></li>
+          <li>uot.act.tz</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>{{ t.footer_copy }}</span>
+      <span>{{ t.footer_credit }}</span>
+    </div>
+  </div>
+</footer>

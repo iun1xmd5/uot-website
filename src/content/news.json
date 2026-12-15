@@ -1,0 +1,32 @@
+[
+  {
+    "date": {"en": "Phase 0 — Weeks 1–2", "sw": "Awamu 0 — Wiki 1–2"},
+    "tag": "draft",
+    "title": {"en": "Roadmap Draft 0 presented to EXCOM", "sw": "Ramani ya Rasimu 0 yawasilishwa kwa EXCOM"},
+    "body": {"en": "The Task Force Team tabled the 12-month implementation roadmap, workstream structure and 90-day quick wins for decision.", "sw": "Kikosi Kazi kiliwasilisha ramani ya utekelezaji ya miezi 12, muundo wa njia za kazi na mafanikio ya siku 90 kwa uamuzi."}
+  },
+  {
+    "date": {"en": "Phase 1 — Weeks 2–8", "sw": "Awamu 1 — Wiki 2–8"},
+    "tag": "planned",
+    "title": {"en": "Call for project concepts opens", "sw": "Wito wa mapendekezo ya miradi wafunguliwa"},
+    "body": {"en": "Units will submit costed project concepts on a standard one-page template for prioritisation in the project portfolio.", "sw": "Vitengo vitawasilisha mapendekezo ya miradi yenye gharama kwa fomu ya ukurasa mmoja kwa ajili ya kupangwa kipaumbele."}
+  },
+  {
+    "date": {"en": "Phase 2 — Weeks 6–16", "sw": "Awamu 2 — Wiki 6–16"},
+    "tag": "planned",
+    "title": {"en": "Interim donation mechanism goes live", "sw": "Njia ya muda ya kuchangia yaanza kufanya kazi"},
+    "body": {"en": "A simple, secure donation route will operate before the full website is complete, so that giving can begin immediately.", "sw": "Njia rahisi na salama ya kuchangia itafanya kazi kabla ya tovuti kamili kukamilika, ili utoaji uanze mara moja."}
+  },
+  {
+    "date": {"en": "Phase 3 — Weeks 12–24", "sw": "Awamu 3 — Wiki 12–24"},
+    "tag": "planned",
+    "title": {"en": "Public launch of website and digital visibility campaign", "sw": "Uzinduzi wa umma wa tovuti na kampeni ya uwepo kidijitali"},
+    "body": {"en": "The MVP website, Case for Support and the Buy a Brick campaign are launched together across digital and community channels.", "sw": "Tovuti ya MVP, Kesi ya Msaada na kampeni ya Nunua Toofali vinazinduliwa pamoja kupitia njia za kidijitali na za jamii."}
+  },
+  {
+    "date": {"en": "Phase 4 — Months 6–12", "sw": "Awamu 4 — Miezi 6–12"},
+    "tag": "planned",
+    "title": {"en": "Quarterly transparency reporting begins", "sw": "Ripoti za uwazi za kila robo mwaka zinaanza"},
+    "body": {"en": "Donor transparency reports and quarterly EXCOM dashboards are published on a regular cycle.", "sw": "Ripoti za uwazi za wafadhili na dashibodi za EXCOM za kila robo mwaka huchapishwa kwa mzunguko wa mara kwa mara."}
+  }
+]

@@ -1,0 +1,29 @@
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ url('home') }}">
+      <img src="/assets/uot-logo.jpeg" alt="" width="46" height="46">
+      <span class="brand-text">
+        <span class="brand-name">{{ t.site_name }}</span>
+        <span class="brand-sub">{{ t.site_tagline }}</span>
+      </span>
+    </a>
+
+    <button class="burger" id="burger" aria-expanded="false"
+            aria-controls="primaryNav" aria-label="{{ t.nav_menu }}">
+      <span></span><span></span><span></span>
+    </button>
+
+    {% include "partials/nav.html" %}
+
+    <div class="header-actions">
+      <a class="lang-toggle" href="{{ lang_swap_url }}"
+         hreflang="{{ other_lang }}"
+         aria-label="{{ t.lang_switch }}">
+        {{ 'SW' if lang == 'en' else 'EN' }}
+      </a>
+      <a class="btn btn--gold btn--sm" href="{{ url('give') if 'give' in nav|map(attribute='route')|list else '#' }}">
+        {{ t.cta_donate }}
+      </a>
+    </div>
+  </div>
+</header>

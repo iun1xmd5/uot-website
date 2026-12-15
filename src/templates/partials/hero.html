@@ -1,0 +1,12 @@
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.hero_eyebrow }}</span>
+    <h1>{{ t.hero_title | safe }}</h1>
+    <p>{{ t.hero_lead }}</p>
+    <div class="hero-actions">
+      <a class="btn btn--gold" href="{{ url('give') }}">{{ t.cta_invest }}</a>
+      <a class="btn btn--on-dark" href="{{ url('case') }}">{{ t.cta_case }}</a>
+    </div>
+    <p class="hero-note">{{ t.hero_note }}</p>
+  </div>
+</div>

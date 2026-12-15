@@ -1,0 +1,24 @@
+/* UoT design tokens — colour, spacing, type */
+:root{
+  --navy:#143764;
+  --navy-900:#0b1f38;
+  --navy-700:#102c50;
+  --navy-600:#1d4a80;
+  --gold:#b8860b;
+  --gold-300:#e0b95a;
+  --gold-100:#f7edd6;
+  --ink:#151a21;
+  --muted:#5c6675;
+  --line:#e3e7ee;
+  --bg:#ffffff;
+  --bg-soft:#f2f4f7;
+  --ok:#1f7a4d;
+  --danger:#b3261e;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 1px 2px rgba(11,31,56,.06), 0 10px 28px rgba(11,31,56,.07);
+  --shadow-lg:0 2px 4px rgba(11,31,56,.08), 0 22px 48px rgba(11,31,56,.12);
+  --wrap:1180px;
+  --font-display:Georgia,"Iowan Old Style","Times New Roman",serif;
+  --font-body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
