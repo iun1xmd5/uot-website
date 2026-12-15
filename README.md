@@ -1,4 +1,4 @@
-# University of Tarime — Website
+# University of Tarime (UoT) — Website
 
 Official institutional website for the **University of Tarime (UoT)**, Tarime, Mara, Tanzania.
 Production domain: **uot.ac.tz**.
