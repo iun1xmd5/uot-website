@@ -1,4 +1,7 @@
-.PHONY: build test preview clean deploy-check lint
+.PHONY: build test preview clean deploy-check lint serve
+
+serve:
+	python3 -m http.server 8000 -d _site
 
 build:
 	python3 build.py

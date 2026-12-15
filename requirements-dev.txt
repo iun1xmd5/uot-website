@@ -1,5 +1,13 @@
+# Development and CI dependencies.
+# Install with: pip install -r requirements-dev.txt
+# (this pulls in requirements.txt too via the -r line below)
+
 -r requirements.txt
+
+# Test runner — used by .github/workflows/validate.yml
 pytest>=8,<9
-pytest-cov>=5,<6
-linkchecker>=10,<11
-detect-secrets>=1.5,<2
+
+# Optional but useful locally:
+pytest-cov>=5,<6        # coverage report with: pytest --cov
+linkchecker>=10,<11     # used by scheduled-link-check.yml
+detect-secrets>=1.5,<2  # pre-commit secret scanning: detect-secrets scan
