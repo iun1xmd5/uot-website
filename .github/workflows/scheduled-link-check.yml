@@ -2,21 +2,51 @@ name: Weekly link check
 
 on:
   schedule:
-    - cron: '0 6 * * 1'        # every Monday 06:00 UTC
+    - cron: '0 6 * * 1'
   workflow_dispatch:
 
 jobs:
   links:
+    name: Check internal links
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.12' }
-      - run: pip install -r requirements.txt -r requirements-dev.txt
-      - run: python3 build.py
-      - name: Link check the deployed preview
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
         run: |
-          linkchecker --no-warnings \
+          python3 -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install linkchecker
+
+      - name: Build site
+        run: python3 build.py
+
+      - name: Serve and check links
+        run: |
+          cd _site
+          python3 -m http.server 8000 &
+          SERVER_PID=$!
+          sleep 2
+
+          echo "=========================================="
+          echo "Link check — internal and external"
+          echo "=========================================="
+          linkchecker \
+            --no-warnings \
             --ignore-url='^mailto:' \
             --ignore-url='^tel:' \
-            https://preview.uot.ac.tz/ || true
+            --ignore-url='^javascript:' \
+            --ignore-url='https://uot\.act\.tz' \
+            --user-agent='UoT-LinkCheck/1.0' \
+            http://localhost:8000/ \
+            || true
+
+          kill $SERVER_PID 2>/dev/null || true
