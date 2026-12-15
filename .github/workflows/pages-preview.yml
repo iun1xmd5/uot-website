@@ -36,10 +36,16 @@ jobs:
 
       - name: Build site
         run: python3 build.py
+        env:
+          SITE_BASE: /uot-website
 
       - name: Override robots.txt for preview (never index)
         run: |
           printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
+
+      - name: Fix 404 links for preview base path
+        run: |
+          sed -i 's|href="/"|href="/uot-website/"|g; s|href="/sw/"|href="/uot-website/sw/"|g' _site/404.html
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

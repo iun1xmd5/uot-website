@@ -8,6 +8,7 @@ Auto-discovers pages from src/templates/pages/*.html, so adding a new page
 is just: create the template, add its route to routes.json, add its strings
 to en.json and sw.json. No change to this file.
 """
+import os
 import json
 import shutil
 from pathlib import Path
@@ -19,7 +20,7 @@ ROOT = Path(__file__).parent
 SRC = ROOT / "src"
 OUT = ROOT / "_site"
 DOMAIN = "uot.act.tz"
-
+BASE = os.environ.get("SITE_BASE", "").rstrip("/")   # "" for production, "/uot-website" for Pages
 
 def load_json(path):
     return json.loads((ROOT / path).read_text(encoding="utf-8"))
@@ -104,8 +105,10 @@ def build():
                 "page": page,
                 "t": t,
                 "nav": [{"route": r} for r in PAGES],
-                "url": lambda r, _l=lang: page_url(r, _l),
-                "lang_swap_url": page_url(page, other),
+                "base": BASE,
+                "url": lambda r, _l=lang: BASE + page_url(r, _l),
+                "lang_swap_url": BASE + page_url(page, other),
+
                 "canonical": f"https://{DOMAIN}{page_url(page, lang)}",
                 "alt_en": f"https://{DOMAIN}{page_url(page, 'en')}",
                 "alt_sw": f"https://{DOMAIN}{page_url(page, 'sw')}",
