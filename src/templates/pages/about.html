@@ -1,13 +1,226 @@
 {% extends "base.html" %}
 
 {% block content %}
+
+<!-- =========================================================
+     Intro + Identity
+     ========================================================= -->
 <div class="section">
   <div class="wrap">
-    <h1>{{ t['nav_' + page] }}</h1>
-    <p class="lead">{{ t.coming_soon }}</p>
-    <p style="margin-top:1.5rem">
-      <a class="btn btn--ghost" href="{{ url('home') }}">{{ t.nav_home }}</a>
-    </p>
+    <span class="eyebrow">{{ t.about_eyebrow }}</span>
+    <h1>{{ t.about_title }}</h1>
+    <p class="lead">{{ t.about_lead }}</p>
+
+    <div style="margin-top:3.5rem">
+      <span class="eyebrow">{{ t.about_identity_eyebrow }}</span>
+      <h2>{{ t.about_identity_title }}</h2>
+      <p class="lead">{{ t.about_identity_lead }}</p>
+
+      <div class="grid grid--3 reveal" style="margin-top:2rem">
+        <div class="card">
+          <h3>{{ t.id1_t }}</h3>
+          <p>{{ t.id1_d }}</p>
+        </div>
+        <div class="card">
+          <h3>{{ t.id2_t }}</h3>
+          <p>{{ t.id2_d }}</p>
+        </div>
+        <div class="card">
+          <h3>{{ t.id3_t }}</h3>
+          <p>{{ t.id3_d }}</p>
+        </div>
+      </div>
+    </div>
   </div>
 </div>
+
+<!-- =========================================================
+     Mission & Vision
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.about_purpose_eyebrow }}</span>
+    <h2>{{ t.about_purpose_title }}</h2>
+
+    <div class="grid grid--2 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.about_mission_t }}</h3>
+        <p>{{ t.about_mission_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.about_vision_t }}</h3>
+        <p>{{ t.about_vision_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Fourth generation
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.about_gen_eyebrow }}</span>
+    <h2>{{ t.about_gen_title }}</h2>
+    <p class="lead">{{ t.about_gen_lead }}</p>
+
+    <div class="phases reveal" style="margin-top:2rem">
+      <div class="phase">
+        <div class="phase-tag">Generation 1</div>
+        <h4>{{ t.gen1_t }}</h4>
+        <p>{{ t.gen1_d }}</p>
+      </div>
+      <div class="phase">
+        <div class="phase-tag">Generation 2</div>
+        <h4>{{ t.gen2_t }}</h4>
+        <p>{{ t.gen2_d }}</p>
+      </div>
+      <div class="phase">
+        <div class="phase-tag">Generation 3</div>
+        <h4>{{ t.gen3_t }}</h4>
+        <p>{{ t.gen3_d }}</p>
+      </div>
+      <div class="phase is-active">
+        <div class="phase-tag">Generation 4</div>
+        <h4>{{ t.gen4_t }}</h4>
+        <p>{{ t.gen4_d }}</p>
+      </div>
+    </div>
+
+    <p style="margin-top:2rem;max-width:70ch;color:var(--muted)">{{ t.about_gen_context }}</p>
+  </div>
+</div>
+
+<!-- =========================================================
+     Five strategic pillars
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.about_sp_eyebrow }}</span>
+    <h2>{{ t.about_sp_title }}</h2>
+    <p class="lead">{{ t.about_sp_lead }}</p>
+
+    <div class="grid grid--5 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.sp1_t }}</h3>
+        <p>{{ t.sp1_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.sp2_t }}</h3>
+        <p>{{ t.sp2_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.sp3_t }}</h3>
+        <p>{{ t.sp3_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.sp4_t }}</h3>
+        <p>{{ t.sp4_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.sp5_t }}</h3>
+        <p>{{ t.sp5_d }}</p>
+      </div>
+    </div>
+
+    <p style="margin-top:1.5rem;color:var(--muted);font-size:.9rem">{{ t.about_sp_context }}</p>
+  </div>
+</div>
+
+<!-- =========================================================
+     Values
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.about_values_eyebrow }}</span>
+    <h2>{{ t.about_values_title }}</h2>
+    <p class="lead">{{ t.about_values_lead }}</p>
+
+    <div class="grid grid--4 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.val1_t }}</h3>
+        <p>{{ t.val1_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.val2_t }}</h3>
+        <p>{{ t.val2_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.val3_t }}</h3>
+        <p>{{ t.val3_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.val4_t }}</h3>
+        <p>{{ t.val4_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Governance
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.about_gov_eyebrow }}</span>
+    <h2>{{ t.about_gov_title }}</h2>
+    <p class="lead">{{ t.about_gov_lead }}</p>
+
+    <div class="grid grid--3 reveal" style="margin-top:2rem">
+      <div class="card">
+        <h3>{{ t.gov1_t }}</h3>
+        <p>{{ t.gov1_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.gov2_t }}</h3>
+        <p>{{ t.gov2_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.gov3_t }}</h3>
+        <p>{{ t.gov3_d }}</p>
+      </div>
+    </div>
+
+    <div class="notice reveal" style="margin-top:2rem">
+      <strong>{{ t.about_note_t }}</strong>
+      {{ t.about_note_d }}
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Chairman's message
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <div class="quote-block reveal">
+      <blockquote>{{ t.about_chair_quote }}</blockquote>
+      <div class="quote-attribution">
+        <strong>{{ t.about_chair_name }}</strong>
+        <span class="role">{{ t.about_chair_role }}</span>
+      </div>
+    </div>
+    <p class="quote-proverb">{{ t.about_proverb }}</p>
+  </div>
+</div>
+
+<!-- =========================================================
+     CTA
+     ========================================================= -->
+<div class="section section--soft" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <span class="eyebrow">{{ t.about_cta_eyebrow }}</span>
+        <h2>{{ t.about_cta_title }}</h2>
+        <p>{{ t.about_cta_lead }}</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="{{ url('case') if 'case' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_case }}</a>
+        <a class="btn btn--on-dark" href="{{ url('give') if 'give' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_invest }}</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 {% endblock %}

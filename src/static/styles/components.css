@@ -157,6 +157,46 @@
 }
 .notice strong{color:#4a3c0e}
 
+/* ---------- Quote block (Chairman's message) ---------- */
+.quote-block{
+  border-left:4px solid var(--gold);
+  background:var(--gold-100);
+  padding:1.8rem 2rem;
+  border-radius:0 var(--radius) var(--radius) 0;
+}
+.quote-block blockquote{
+  margin:0 0 1.2rem;
+  font-family:var(--font-display);
+  font-size:clamp(1.05rem,1.6vw,1.25rem);
+  line-height:1.55;
+  color:var(--navy);
+  font-style:italic;
+}
+.quote-attribution{
+  font-size:.9rem;
+  line-height:1.5;
+  color:var(--muted);
+}
+.quote-attribution strong{
+  display:block;
+  color:var(--navy);
+  font-size:1rem;
+  margin-bottom:.15rem;
+}
+.quote-attribution .role{
+  font-size:.82rem;
+}
+.quote-proverb{
+  margin-top:1.5rem;
+  padding-top:1.2rem;
+  border-top:1px solid rgba(184,134,11,.35);
+  font-family:var(--font-display);
+  font-style:italic;
+  font-size:.92rem;
+  color:var(--muted);
+  text-align:center;
+}
+
 /* ---------- Give page forms ---------- */
 .give-layout{
   display:grid;grid-template-columns:1.05fr .95fr;
