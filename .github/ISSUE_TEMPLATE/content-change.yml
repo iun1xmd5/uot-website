@@ -1,0 +1,58 @@
+name: Content change
+description: Request a text edit, new project, or new news item
+title: "[Content] "
+labels: ["content", "needs-triage"]
+body:
+  - type: dropdown
+    id: page
+    attributes:
+      label: Which page?
+      options:
+        - Home
+        - About UoT
+        - Programmes
+        - Case for Support
+        - Invest / Donate
+        - Buy a Brick
+        - News
+        - Partners
+        - Contact
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: [English, Swahili, Both]
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+      description: Copy the sentence currently on the page
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed text
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why?
+      description: One or two sentences. Include an EXCOM reference if this changes any figure.
+
+  - type: checkboxes
+    id: approval
+    attributes:
+      label: Approval
+      options:
+        - label: This change does not alter any cost band, target or donor-facing figure
+        - label: EXCOM has approved this change (reference in the reason field)

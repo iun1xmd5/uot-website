@@ -1,0 +1,9 @@
+[project]
+name = "uot-website"
+version = "1.0.0"
+description = "University of Tarime institutional website"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
