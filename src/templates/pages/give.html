@@ -1,13 +1,228 @@
 {% extends "base.html" %}
 
 {% block content %}
+
+<!-- =========================================================
+     Intro
+     ========================================================= -->
 <div class="section">
   <div class="wrap">
-    <h1>{{ t['nav_' + page] }}</h1>
-    <p class="lead">{{ t.coming_soon }}</p>
-    <p style="margin-top:1.5rem">
-      <a class="btn btn--ghost" href="{{ url('home') }}">{{ t.nav_home }}</a>
-    </p>
+    <span class="eyebrow">{{ t.give_eyebrow }}</span>
+    <h1>{{ t.give_title }}</h1>
+    <p class="lead">{{ t.give_lead }}</p>
+
+    <div class="notice" style="margin-top:2rem;max-width:62ch">
+      <strong>{{ t.f_demo_title }}</strong>
+      {{ t.f_demo }}
+    </div>
   </div>
 </div>
+
+<!-- =========================================================
+     Form + Sidebar
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <div class="give-layout">
+
+      <!-- Donation form -->
+      <div class="form-card">
+        <form id="donateForm" novalidate>
+          <div class="field">
+            <label for="d-name">{{ t.f_name }}</label>
+            <input type="text" id="d-name" name="name" required autocomplete="name">
+            <div class="form-error" id="err-name">{{ t.err_required }}</div>
+          </div>
+
+          <div class="field">
+            <label for="d-email">{{ t.f_email }}</label>
+            <input type="email" id="d-email" name="email" required autocomplete="email">
+            <div class="form-error" id="err-email">{{ t.err_email }}</div>
+          </div>
+
+          <div class="field">
+            <label for="d-phone">{{ t.f_phone }} <span class="hint">{{ t.f_phone_hint }}</span></label>
+            <input type="tel" id="d-phone" name="phone" autocomplete="tel" placeholder="+255 7XX XXX XXX">
+          </div>
+
+          <div class="field">
+            <label for="d-amount">{{ t.f_amount }}</label>
+            <div class="presets" role="group" aria-label="{{ t.f_amount }}">
+              <button type="button" class="preset" data-amount="5000">5,000</button>
+              <button type="button" class="preset" data-amount="25000">25,000</button>
+              <button type="button" class="preset" data-amount="100000">100,000</button>
+              <button type="button" class="preset" data-amount="500000">500,000</button>
+            </div>
+            <input type="number" id="d-amount" name="amount" min="1000" step="1000" required>
+            <div class="form-error" id="err-amount">{{ t.err_amount }}</div>
+          </div>
+
+          <div class="field">
+            <label>{{ t.f_freq }}</label>
+            <div class="radio-row">
+              <label><input type="radio" name="freq" value="once" checked> {{ t.freq_once }}</label>
+              <label><input type="radio" name="freq" value="monthly"> {{ t.freq_monthly }}</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="d-designation">{{ t.f_designation }}</label>
+            <select id="d-designation" name="designation">
+              <option value="general">{{ t.desig_general }}</option>
+              <option value="brick">{{ t.desig_brick }}</option>
+              <option value="projects">{{ t.desig_projects }}</option>
+              <option value="endowment">{{ t.desig_endowment }}</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="d-method">{{ t.f_method }}</label>
+            <select id="d-method" name="method">
+              <option value="mpesa">{{ t.method_mpesa }}</option>
+              <option value="mixx">{{ t.method_mixx }}</option>
+              <option value="airtel">{{ t.method_airtel }}</option>
+              <option value="halo">{{ t.method_halo }}</option>
+              <option value="bank">{{ t.method_bank }}</option>
+              <option value="card">{{ t.method_card }}</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="d-message">{{ t.f_message }} <span class="hint">{{ t.f_message_hint }}</span></label>
+            <textarea id="d-message" name="message"></textarea>
+          </div>
+
+          <div class="field">
+            <label class="consent">
+              <input type="checkbox" id="d-consent" name="consent" required>
+              <span>{{ t.f_consent }}</span>
+            </label>
+            <div class="form-error" id="err-consent">{{ t.err_consent }}</div>
+          </div>
+
+          <button type="submit" class="btn btn--gold btn--block">{{ t.f_submit }}</button>
+        </form>
+
+        <div class="success" id="donateSuccess" role="status" aria-live="polite">
+          <h3>{{ t.success_title }}</h3>
+          <p>{{ t.success_body }}</p>
+          <p>{{ t.success_ref }}: <span class="ref" id="donateRef">—</span></p>
+        </div>
+      </div>
+
+      <!-- Sidebar: ways to give -->
+      <div>
+        <h2>{{ t.give_ways_t }}</h2>
+        <div class="methods">
+          <div class="method">
+            <span class="method-dot"></span>
+            <div><strong>{{ t.method_mpesa }}</strong><br><span>{{ t.give_mpesa_d }}</span></div>
+          </div>
+          <div class="method">
+            <span class="method-dot"></span>
+            <div><strong>{{ t.method_mixx }}</strong><br><span>{{ t.give_mixx_d }}</span></div>
+          </div>
+          <div class="method">
+            <span class="method-dot"></span>
+            <div><strong>{{ t.method_airtel }}</strong><br><span>{{ t.give_airtel_d }}</span></div>
+          </div>
+          <div class="method">
+            <span class="method-dot"></span>
+            <div><strong>{{ t.method_halo }}</strong><br><span>{{ t.give_halo_d }}</span></div>
+          </div>
+          <div class="method">
+            <span class="method-dot"></span>
+            <div><strong>{{ t.method_bank }}</strong><br><span>{{ t.give_bank_d }}</span></div>
+          </div>
+          <div class="method">
+            <span class="method-dot"></span>
+            <div><strong>{{ t.method_card }}</strong><br><span>{{ t.give_card_d }}</span></div>
+          </div>
+        </div>
+
+        <div class="notice" style="margin-top:1.4rem">
+          <strong>{{ t.give_note_t }}</strong>
+          {{ t.give_note_d }}
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Where your gift goes
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.give_where_eyebrow }}</span>
+    <h2>{{ t.give_where_title }}</h2>
+    <p class="lead">{{ t.give_where_lead }}</p>
+
+    <div class="grid grid--4 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.desig_general }}</h3>
+        <p>{{ t.give_where1_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.desig_brick }}</h3>
+        <p>{{ t.give_where2_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.desig_projects }}</h3>
+        <p>{{ t.give_where3_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.desig_endowment }}</h3>
+        <p>{{ t.give_where4_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     How we handle your gift
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.give_acc_eyebrow }}</span>
+    <h2>{{ t.give_acc_title }}</h2>
+
+    <div class="grid grid--3 reveal" style="margin-top:2rem">
+      <div class="card">
+        <h3>{{ t.give_acc1_t }}</h3>
+        <p>{{ t.give_acc1_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.give_acc2_t }}</h3>
+        <p>{{ t.give_acc2_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.give_acc3_t }}</h3>
+        <p>{{ t.give_acc3_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     CTA — larger gifts
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <span class="eyebrow">{{ t.give_cta_eyebrow }}</span>
+        <h2>{{ t.give_cta_title }}</h2>
+        <p>{{ t.give_cta_lead }}</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="mailto:resource@uot.act.tz">{{ t.give_cta_contact }}</a>
+        <a class="btn btn--on-dark"
+           href="{{ url('contact') if 'contact' in nav|map(attribute='route')|list else '#' }}">{{ t.nav_contact }}</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 {% endblock %}

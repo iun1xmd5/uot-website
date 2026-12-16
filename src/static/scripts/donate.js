@@ -1,6 +1,6 @@
 // donate.js — donation form logic.
-// Handles preset amounts, Buy a Brick tier selectors, validation and submit.
-// No-ops unless #donateForm is present on the page.
+// Handles URL param prefill (from Buy a Brick links), preset amounts,
+// validation, submit and success state.
 
 import { apiPost, apiConfigured } from './api.js';
 
@@ -11,6 +11,28 @@ export function initDonateForm() {
   const success = document.getElementById('donateSuccess');
   const refEl   = document.getElementById('donateRef');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ---------- URL param prefill ----------
+  // Buy a Brick tier links: /invest.html?amount=5000&designation=brick
+  const params = new URLSearchParams(window.location.search);
+  const urlAmount = params.get('amount');
+  const urlDesignation = params.get('designation');
+
+  if (urlAmount) {
+    const amountInput = document.getElementById('d-amount');
+    if (amountInput) {
+      amountInput.value = urlAmount;
+      document.querySelectorAll('.preset').forEach(b => {
+        if (b.dataset.amount === urlAmount) {
+          b.setAttribute('aria-pressed', 'true');
+        }
+      });
+    }
+  }
+  if (urlDesignation) {
+    const designation = document.getElementById('d-designation');
+    if (designation) designation.value = urlDesignation;
+  }
 
   // ---------- Preset amount buttons ----------
   document.querySelectorAll('.preset').forEach(btn => {
@@ -115,7 +137,6 @@ export function initDonateForm() {
     }
 
     if (!reference) {
-      // Draft 0 behaviour: generate a client-side reference so the flow completes
       reference = 'UoT-' + new Date().getFullYear() + '-' +
         Math.random().toString(36).slice(2, 6).toUpperCase();
     }
