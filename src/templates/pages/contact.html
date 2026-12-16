@@ -1,13 +1,184 @@
 {% extends "base.html" %}
 
 {% block content %}
+
+<!-- =========================================================
+     Intro
+     ========================================================= -->
 <div class="section">
   <div class="wrap">
-    <h1>{{ t['nav_' + page] }}</h1>
-    <p class="lead">{{ t.coming_soon }}</p>
-    <p style="margin-top:1.5rem">
-      <a class="btn btn--ghost" href="{{ url('home') }}">{{ t.nav_home }}</a>
-    </p>
+    <span class="eyebrow">{{ t.contact_eyebrow }}</span>
+    <h1>{{ t.contact_title }}</h1>
+    <p class="lead">{{ t.contact_lead }}</p>
   </div>
 </div>
+
+<!-- =========================================================
+     Form + Sidebar
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <div class="give-layout">
+
+      <!-- Contact form -->
+      <div class="form-card">
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="c-name">{{ t.f_name }}</label>
+            <input type="text" id="c-name" name="name" required autocomplete="name">
+            <div class="form-error" id="c-err-name">{{ t.err_required }}</div>
+          </div>
+
+          <div class="field">
+            <label for="c-email">{{ t.f_email }}</label>
+            <input type="email" id="c-email" name="email" required autocomplete="email">
+            <div class="form-error" id="c-err-email">{{ t.err_email }}</div>
+          </div>
+
+          <div class="field">
+            <label for="c-subject">{{ t.f_subject }} <span class="hint">{{ t.f_optional }}</span></label>
+            <input type="text" id="c-subject" name="subject">
+          </div>
+
+          <div class="field">
+            <label for="c-message">{{ t.f_message }}</label>
+            <textarea id="c-message" name="message" required></textarea>
+            <div class="form-error" id="c-err-message">{{ t.err_required }}</div>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block">{{ t.f_send }}</button>
+        </form>
+
+        <div class="success" id="contactSuccess" role="status" aria-live="polite">
+          <h3>{{ t.contact_success_t }}</h3>
+          <p>{{ t.contact_success_d }}</p>
+        </div>
+      </div>
+
+      <!-- Sidebar: contact details + map -->
+      <div>
+        <h2>{{ t.c_info_t }}</h2>
+        <ul class="contact-list">
+          <li>
+            <div>
+              <strong>{{ t.c_address }}</strong>
+              <span>P.O. Box 229, Tarime, Mara, Tanzania</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>{{ t.c_email }}</strong>
+              <span><a href="mailto:info@uot.act.tz">info@uot.act.tz</a></span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>{{ t.c_resource }}</strong>
+              <span><a href="mailto:resource@uot.act.tz">resource@uot.act.tz</a></span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>{{ t.c_web }}</strong>
+              <span>uot.act.tz</span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="map-placeholder" style="margin-top:1.4rem">
+          <div>
+            <strong>{{ t.c_map_t }}</strong><br>
+            <span>{{ t.c_map_d }}</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Before you write
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.contact_prep_eyebrow }}</span>
+    <h2>{{ t.contact_prep_title }}</h2>
+    <p class="lead">{{ t.contact_prep_lead }}</p>
+
+    <div class="grid grid--3 reveal" style="margin-top:2rem">
+      <article class="card">
+        <h3>{{ t.prep1_t }}</h3>
+        <p>{{ t.prep1_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm"
+             href="{{ url('case') if 'case' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_case }}</a>
+        </p>
+      </article>
+      <article class="card">
+        <h3>{{ t.prep2_t }}</h3>
+        <p>{{ t.prep2_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm"
+             href="{{ url('brick') if 'brick' in nav|map(attribute='route')|list else '#' }}">{{ t.home_brick_cta }}</a>
+        </p>
+      </article>
+      <article class="card">
+        <h3>{{ t.prep3_t }}</h3>
+        <p>{{ t.prep3_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm"
+             href="{{ url('give') if 'give' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_invest }}</a>
+        </p>
+      </article>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     What to expect
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.contact_resp_eyebrow }}</span>
+    <h2>{{ t.contact_resp_title }}</h2>
+    <p class="lead">{{ t.contact_resp_lead }}</p>
+
+    <div class="grid grid--3 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.resp1_t }}</h3>
+        <p>{{ t.resp1_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.resp2_t }}</h3>
+        <p>{{ t.resp2_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.resp3_t }}</h3>
+        <p>{{ t.resp3_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     CTA
+     ========================================================= -->
+<div class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <span class="eyebrow">{{ t.contact_cta_eyebrow }}</span>
+        <h2>{{ t.contact_cta_title }}</h2>
+        <p>{{ t.contact_cta_lead }}</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="mailto:resource@uot.act.tz">{{ t.give_cta_contact }}</a>
+        <a class="btn btn--on-dark"
+           href="{{ url('case') if 'case' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_case }}</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 {% endblock %}

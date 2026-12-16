@@ -303,6 +303,53 @@
   "give_cta_title": "Considering a significant gift?",
   "give_cta_lead": "For contributions above 500,000 TZS, or for named facility partnerships, contact the Task Force Team directly.",
   "give_cta_contact": "Email the team",
+  
+  
+  "title_contact": "Contact — University of Tarime",
+  "desc_contact": "Get in touch with the UoT Task Force Team — philanthropy, partnerships, media and general enquiries.",
+
+  "contact_eyebrow": "Contact",
+  "contact_title": "Get in touch with the Task Force Team",
+  "contact_lead": "Whether you are considering a gift, a partnership or a question, we would like to hear from you. Every message receives a reply.",
+
+  "c_info_t": "Contact details",
+  "c_address": "Address",
+  "c_email": "Email",
+  "c_resource": "Resource mobilisation",
+  "c_web": "Website",
+  "c_map_t": "Map",
+  "c_map_d": "Interactive map to be embedded at launch — Tarime, Mara.",
+
+  "f_subject": "Subject",
+  "f_send": "Send message",
+  "f_optional": "Optional",
+
+  "contact_success_t": "Message received",
+  "contact_success_d": "Thank you. The Task Force Team will respond to your message within two working days.",
+
+  "contact_prep_eyebrow": "Before you write",
+  "contact_prep_title": "Some answers are already on the site",
+  "contact_prep_lead": "Most questions people ask are answered on these pages. If yours is not, we would still love to hear from you.",
+  "prep1_t": "Why UoT matters",
+  "prep1_d": "The Case for Support explains what UoT is, why it is being built, and why your support makes a difference.",
+  "prep2_t": "Buy a Brick campaign",
+  "prep2_d": "How the grassroots campaign works, what the contribution levels are, and what happens to every brick.",
+  "prep3_t": "Ways to give",
+  "prep3_d": "The Invest page shows the four designations, payment methods and the receipting process — before you send us a message.",
+
+  "contact_resp_eyebrow": "What to expect",
+  "contact_resp_title": "How we respond",
+  "contact_resp_lead": "How the Task Force Team handles enquiries.",
+  "resp1_t": "Response time",
+  "resp1_d": "We aim to reply within two working days. During peak phases — such as campaign launches — responses may take longer, but every message receives an acknowledgement.",
+  "resp2_t": "Confidentiality",
+  "resp2_d": "Correspondence is held under the University's privacy policy. Donor and partnership conversations are treated as confidential until you agree otherwise.",
+  "resp3_t": "Follow-up",
+  "resp3_d": "If you have not received a reply within three working days, write to us again. We would rather hear from you twice than lose your enquiry.",
+
+  "contact_cta_eyebrow": "Prefer email?",
+  "contact_cta_title": "Write to us directly",
+  "contact_cta_lead": "If you would rather not use the form, email the Task Force Team. We reply to every message.",
 
   "footer_blurb": "University of Tarime — a community-owned, not-for-profit, AI-enabled entrepreneurial university being established in Tarime, Mara, Tanzania. Established 2027.",
   "footer_explore": "Explore",

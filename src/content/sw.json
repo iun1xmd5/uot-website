@@ -303,6 +303,53 @@
   "give_cta_title": "Unafikiria zawadi kubwa?",
   "give_cta_lead": "Kwa michango zaidi ya TZS 500,000, au kwa ushirikiano wa vituo vyenye majina, wasiliana na Kikosi Kazi moja kwa moja.",
   "give_cta_contact": "Tuma barua pepe",
+  
+  
+  "title_contact": "Wasiliana — Chuo Kikuu cha Tarime",
+  "desc_contact": "Wasiliana na Kikosi Kazi cha UoT — ufadhili, ushirikiano, vyombo vya habari na maswali ya jumla.",
+
+  "contact_eyebrow": "Wasiliana",
+  "contact_title": "Wasiliana na Kikosi Kazi",
+  "contact_lead": "Iwe unafikiria zawadi, ushirikiano au una swali, tungependa kusikia kutoka kwako. Kila ujumbe unapata jibu.",
+
+  "c_info_t": "Maelezo ya mawasiliano",
+  "c_address": "Anwani",
+  "c_email": "Barua pepe",
+  "c_resource": "Ukusanyaji rasilimali",
+  "c_web": "Tovuti",
+  "c_map_t": "Ramani",
+  "c_map_d": "Ramani inayoingiliana itawekwa wakati wa uzinduzi — Tarime, Mara.",
+
+  "f_subject": "Mada",
+  "f_send": "Tuma ujumbe",
+  "f_optional": "Hiari",
+
+  "contact_success_t": "Ujumbe umepokelewa",
+  "contact_success_d": "Asante. Kikosi Kazi kitajibu ujumbe wako ndani ya siku mbili za kazi.",
+
+  "contact_prep_eyebrow": "Kabla ya kuandika",
+  "contact_prep_title": "Baadhi ya majibu yamo kwenye tovuti",
+  "contact_prep_lead": "Maswali mengi ambayo watu huuliza yanajibiwa kwenye kurasa hizi. Ikiwa yako hayajajibiwa, bado tungependa kusikia kutoka kwako.",
+  "prep1_t": "Kwa nini UoT ni muhimu",
+  "prep1_d": "Kesi ya Msaada inaeleza UoT ni nini, kwa nini inajengwa, na kwa nini msaada wako unaleta tofauti.",
+  "prep2_t": "Kampeni ya Nunua Toofali",
+  "prep2_d": "Jinsi kampeni ya kijamii inavyofanya kazi, ngazi za mchango ni zipi, na nini kinatokea kwa kila toofali.",
+  "prep3_t": "Njia za kutoa",
+  "prep3_d": "Ukurasa wa Toa Mchango unaonyesha matumizi manne, njia za malipo na mchakato wa risiti — kabla hujatuma ujumbe.",
+
+  "contact_resp_eyebrow": "Cha kutarajia",
+  "contact_resp_title": "Jinsi tunavyojibu",
+  "contact_resp_lead": "Jinsi Kikosi Kazi kinavyoshughulikia maswali.",
+  "resp1_t": "Muda wa kujibu",
+  "resp1_d": "Tunalenga kujibu ndani ya siku mbili za kazi. Katika vipindi vya shughuli nyingi — kama uzinduzi wa kampeni — majibu yanaweza kuchukua muda zaidi, lakini kila ujumbe unapata uthibitisho.",
+  "resp2_t": "Usiri",
+  "resp2_d": "Mawasiliano yanahifadhiwa chini ya sera ya faragha ya Chuo. Mazungumzo ya wafadhili na ushirikiano yanachukuliwa kama ya siri hadi ukubali vinginevyo.",
+  "resp3_t": "Ufuatiliaji",
+  "resp3_d": "Ikiwa hujapokea jibu ndani ya siku tatu za kazi, tuandikie tena. Tungependa kusikia kutoka kwako mara mbili kuliko kupoteza swali lako.",
+
+  "contact_cta_eyebrow": "Unapendelea barua pepe?",
+  "contact_cta_title": "Tuandikie moja kwa moja",
+  "contact_cta_lead": "Ikiwa hutaki kutumia fomu, mtumie barua pepe Kikosi Kazi. Tunajibu kila ujumbe.",
 
   "footer_blurb": "Chuo Kikuu cha Tarime — chuo kinachomilikiwa na jamii, kisichotafuta faida, kijasiriamali kinachotumia AI, kinachojengwa Tarime, Mara, Tanzania. Kilianzishwa 2027.",
   "footer_explore": "Gundua",
