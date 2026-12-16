@@ -35,6 +35,20 @@
   color:var(--gold-300);font-weight:700;
 }
 
+/* Compact hero for inner pages */
+.hero--compact{
+  padding-block:clamp(40px,6vw,72px);
+}
+.hero--compact .wrap{
+  max-width:var(--wrap);
+}
+.hero--compact h1{
+  font-size:clamp(1.9rem,3.8vw,2.8rem);
+}
+.hero--compact p{
+  max-width:70ch;
+}
+
 /* ---------- Stats strip ---------- */
 .stats{
   display:grid;
