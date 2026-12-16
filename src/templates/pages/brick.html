@@ -1,13 +1,202 @@
 {% extends "base.html" %}
 
 {% block content %}
+
+<!-- =========================================================
+     Intro
+     ========================================================= -->
 <div class="section">
   <div class="wrap">
-    <h1>{{ t['nav_' + page] }}</h1>
-    <p class="lead">{{ t.coming_soon }}</p>
-    <p style="margin-top:1.5rem">
-      <a class="btn btn--ghost" href="{{ url('home') }}">{{ t.nav_home }}</a>
-    </p>
+    <span class="eyebrow">{{ t.home_brick_eyebrow }}</span>
+    <h1>{{ t.home_brick_title }}</h1>
+    <p class="lead">{{ t.home_brick_lead }}</p>
+
+    <div class="notice" style="margin-top:2rem;max-width:62ch">
+      <strong>{{ t.brick_draft_note_t }}</strong>
+      {{ t.brick_draft_note_d }}
+    </div>
   </div>
 </div>
+
+<!-- =========================================================
+     Why a brick
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.brick_why_eyebrow }}</span>
+    <h2>{{ t.brick_why_title }}</h2>
+    <p class="lead">{{ t.brick_why_lead }}</p>
+
+    <div class="grid grid--3 reveal" style="margin-top:2rem">
+      <div class="card">
+        <div class="card-icon" aria-hidden="true">&#9679;</div>
+        <h3>{{ t.brick_why1_t }}</h3>
+        <p>{{ t.brick_why1_d }}</p>
+      </div>
+      <div class="card">
+        <div class="card-icon" aria-hidden="true">&#9670;</div>
+        <h3>{{ t.brick_why2_t }}</h3>
+        <p>{{ t.brick_why2_d }}</p>
+      </div>
+      <div class="card">
+        <div class="card-icon" aria-hidden="true">&#9679;</div>
+        <h3>{{ t.brick_why3_t }}</h3>
+        <p>{{ t.brick_why3_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Contribution tiers
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.brick_tiers_eyebrow }}</span>
+    <h2>{{ t.brick_tiers_title }}</h2>
+    <p class="lead">{{ t.brick_tiers_lead }}</p>
+
+    <div class="grid grid--4 reveal" style="margin-top:2rem">
+      <div class="card">
+        <span class="pill pill--gold">{{ t.brick_tier1_t }}</span>
+        <h3 style="font-family:var(--font-display);font-size:1.7rem;color:var(--navy)">{{ t.brick_tier1_amt }}</h3>
+        <p>{{ t.brick_tier1_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm btn--block"
+             href="{{ url('give') }}?amount=5000&designation=brick">{{ t.brick_choose }}</a>
+        </p>
+      </div>
+      <div class="card">
+        <span class="pill pill--gold">{{ t.brick_tier2_t }}</span>
+        <h3 style="font-family:var(--font-display);font-size:1.7rem;color:var(--navy)">{{ t.brick_tier2_amt }}</h3>
+        <p>{{ t.brick_tier2_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm btn--block"
+             href="{{ url('give') }}?amount=25000&designation=brick">{{ t.brick_choose }}</a>
+        </p>
+      </div>
+      <div class="card">
+        <span class="pill pill--gold">{{ t.brick_tier3_t }}</span>
+        <h3 style="font-family:var(--font-display);font-size:1.7rem;color:var(--navy)">{{ t.brick_tier3_amt }}</h3>
+        <p>{{ t.brick_tier3_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm btn--block"
+             href="{{ url('give') }}?amount=100000&designation=brick">{{ t.brick_choose }}</a>
+        </p>
+      </div>
+      <div class="card">
+        <span class="pill pill--gold">{{ t.brick_tier4_t }}</span>
+        <h3 style="font-family:var(--font-display);font-size:1.7rem;color:var(--navy)">{{ t.brick_tier4_amt }}</h3>
+        <p>{{ t.brick_tier4_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm btn--block"
+             href="{{ url('give') }}?amount=500000&designation=brick">{{ t.brick_choose }}</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="notice" style="margin-top:2rem">
+      <strong>{{ t.brick_tiers_note_t }}</strong>
+      {{ t.brick_tiers_note_d }}
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     How it works
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.brick_how_eyebrow }}</span>
+    <h2>{{ t.brick_how_title }}</h2>
+    <p class="lead">{{ t.brick_how_lead }}</p>
+
+    <div class="phases reveal" style="margin-top:2rem">
+      <div class="phase">
+        <div class="phase-tag">{{ t.brick_step_label }} 1</div>
+        <h4>{{ t.brick_step1_t }}</h4>
+        <p>{{ t.brick_step1_d }}</p>
+      </div>
+      <div class="phase">
+        <div class="phase-tag">{{ t.brick_step_label }} 2</div>
+        <h4>{{ t.brick_step2_t }}</h4>
+        <p>{{ t.brick_step2_d }}</p>
+      </div>
+      <div class="phase">
+        <div class="phase-tag">{{ t.brick_step_label }} 3</div>
+        <h4>{{ t.brick_step3_t }}</h4>
+        <p>{{ t.brick_step3_d }}</p>
+      </div>
+      <div class="phase">
+        <div class="phase-tag">{{ t.brick_step_label }} 4</div>
+        <h4>{{ t.brick_step4_t }}</h4>
+        <p>{{ t.brick_step4_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Accountability & progress
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.brick_acc_eyebrow }}</span>
+    <h2>{{ t.brick_acc_title }}</h2>
+    <p class="lead">{{ t.brick_acc_lead }}</p>
+
+    <div class="grid grid--3 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.brick_acc1_t }}</h3>
+        <p>{{ t.brick_acc1_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.brick_acc2_t }}</h3>
+        <p>{{ t.brick_acc2_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.brick_acc3_t }}</h3>
+        <p>{{ t.brick_acc3_d }}</p>
+      </div>
+    </div>
+
+    <div class="form-card reveal" style="margin-top:2rem;max-width:720px">
+      <h3>{{ t.brick_progress_title }}</h3>
+      <p style="font-size:.88rem;color:var(--muted)">{{ t.brick_progress_lead }}</p>
+
+      <div class="progress" role="progressbar"
+           aria-valuemin="0" aria-valuemax="100" aria-valuenow="18"
+           aria-label="{{ t.brick_progress_title }}">
+        <div class="progress-bar" style="width:18%"></div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted)">
+        <span>{{ t.brick_progress_raised }}</span>
+        <span>{{ t.brick_progress_target }}</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     CTA
+     ========================================================= -->
+<div class="section section--soft" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <span class="eyebrow">{{ t.brick_cta_eyebrow }}</span>
+        <h2>{{ t.brick_cta_title }}</h2>
+        <p>{{ t.brick_cta_lead }}</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--gold"
+           href="{{ url('give') if 'give' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_invest }}</a>
+        <a class="btn btn--on-dark"
+           href="{{ url('case') if 'case' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_case }}</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 {% endblock %}
