@@ -30,13 +30,13 @@
   "cta_case": "Read the Case for Support",
 
   "stat_1": "Target opening",
-  "stat_2": "Immediate priorities",
-  "stat_3": "Delivery workstreams",
+  "stat_2": "Generation university",
+  "stat_3": "Priority projects",
   "stat_4": "Community-owned",
 
   "home_why_eyebrow": "Why UoT",
   "home_why_title": "Higher education that belongs to Mara",
-  "home_why_lead": "Three commitments shape every decision the Task Force Team makes on behalf of the University.",
+  "home_why_lead": "Three commitments define what UoT is — and what it will never become.",
   "pillar1_t": "Access",
   "pillar1_d": "A community-owned, not-for-profit institution designed to widen access to higher education for young people in Mara and beyond.",
   "pillar2_t": "Relevance",
@@ -77,6 +77,12 @@
   "cta_all_news": "All updates",
   "news_tag_draft": "Draft",
   "news_tag_planned": "Planned",
+    
+  "home_gen_eyebrow": "Fourth generation",
+  "home_gen_cta": "Learn more about UoT",
+  "home_cta_eyebrow": "Ready to build?",
+  "home_cta_title": "Be part of the first generation",
+  "home_cta_lead": "Every contribution — of any size — is receipted, acknowledged and reported. Start now.",
 
   "title_about": "About UoT — University of Tarime",
   "desc_about": "The University of Tarime is a community-owned, not-for-profit, AI-enabled entrepreneurial university being established in Tarime District, Mara Region, Tanzania.",

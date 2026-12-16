@@ -1,0 +1,9 @@
+{# News card — grid presentation used on home page. #}
+{# Expects context: item, lang, t #}
+<article class="card">
+  <span class="pill pill--navy">
+    {{ t.news_tag_draft if item.tag == 'draft' else t.news_tag_planned }}
+  </span>
+  <h3>{{ item.title[lang] }}</h3>
+  <p>{{ item.body[lang] }}</p>
+</article>

@@ -30,13 +30,13 @@
   "cta_case": "Soma Kesi ya Msaada",
 
   "stat_1": "Mwaka wa kufungua",
-  "stat_2": "Vipaumbele vya haraka",
-  "stat_3": "Njia za kazi",
+  "stat_2": "Kizazi cha chuo kikuu",
+  "stat_3": "Miradi ya kipaumbele",
   "stat_4": "Inamilikiwa na jamii",
 
   "home_why_eyebrow": "Kwa nini UoT",
   "home_why_title": "Elimu ya juu inayomilikiwa na Mara",
-  "home_why_lead": "Ahadi tatu zinaongoza kila uamuzi wa Kikosi Kazi kwa niaba ya Chuo.",
+  "home_why_lead": "Ahadi tatu zinaelezea UoT ni nini — na kile ambacho UoT haitakuwa kamwe.",
   "pillar1_t": "Ufikiaji",
   "pillar1_d": "Taasisi inayomilikiwa na jamii, isiyotafuta faida, iliyoundwa kupanua fursa za elimu ya juu kwa vijana wa Mara na zaidi.",
   "pillar2_t": "Umuhimu",
@@ -77,6 +77,12 @@
   "cta_all_news": "Habari zote",
   "news_tag_draft": "Rasimu",
   "news_tag_planned": "Imepangwa",
+  
+  "home_gen_eyebrow": "Kizazi cha nne",
+  "home_gen_cta": "Jifunze zaidi kuhusu UoT",
+  "home_cta_eyebrow": "Tayari kujenga?",
+  "home_cta_title": "Kuwa sehemu ya kizazi cha kwanza",
+  "home_cta_lead": "Kila mchango — wa ukubwa wowote — unapokea risiti, unatambuliwa na kuripotiwa. Anza sasa.",
 
   "title_about": "Kuhusu UoT — Chuo Kikuu cha Tarime",
   "desc_about": "Chuo Kikuu cha Tarime ni chuo kinachomilikiwa na jamii, kisichotafuta faida, kijasiriamali kinachotumia AI, kinachojengwa Wilaya ya Tarime, Mkoa wa Mara, Tanzania.",

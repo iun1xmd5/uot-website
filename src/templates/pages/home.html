@@ -7,12 +7,12 @@
 <!-- Stats strip -->
 <div class="stats">
   <div class="stat"><div class="stat-num">2027</div><div class="stat-label">{{ t.stat_1 }}</div></div>
-  <div class="stat"><div class="stat-num">3</div><div class="stat-label">{{ t.stat_2 }}</div></div>
+  <div class="stat"><div class="stat-num">4th</div><div class="stat-label">{{ t.stat_2 }}</div></div>
   <div class="stat"><div class="stat-num">6</div><div class="stat-label">{{ t.stat_3 }}</div></div>
   <div class="stat"><div class="stat-num">100%</div><div class="stat-label">{{ t.stat_4 }}</div></div>
 </div>
 
-<!-- Why UoT -->
+<!-- Identity -->
 <div class="section">
   <div class="wrap">
     <span class="eyebrow">{{ t.home_why_eyebrow }}</span>
@@ -21,43 +21,34 @@
 
     <div class="grid grid--3 reveal" style="margin-top:2rem">
       <div class="card">
-        <div class="card-icon" aria-hidden="true">&#9679;</div>
-        <h3>{{ t.pillar1_t }}</h3>
-        <p>{{ t.pillar1_d }}</p>
+        <h3>{{ t.id1_t }}</h3>
+        <p>{{ t.id1_d }}</p>
       </div>
       <div class="card">
-        <div class="card-icon" aria-hidden="true">&#9670;</div>
-        <h3>{{ t.pillar2_t }}</h3>
-        <p>{{ t.pillar2_d }}</p>
+        <h3>{{ t.id2_t }}</h3>
+        <p>{{ t.id2_d }}</p>
       </div>
       <div class="card">
-        <div class="card-icon" aria-hidden="true">&#9679;</div>
-        <h3>{{ t.pillar3_t }}</h3>
-        <p>{{ t.pillar3_d }}</p>
+        <h3>{{ t.id3_t }}</h3>
+        <p>{{ t.id3_d }}</p>
       </div>
     </div>
   </div>
 </div>
 
-<!-- Roadmap phases -->
+<!-- Fourth generation callout -->
 <div class="section section--soft">
   <div class="wrap">
-    <span class="eyebrow">{{ t.home_road_eyebrow }}</span>
-    <h2>{{ t.home_road_title }}</h2>
-    <p class="lead">{{ t.home_road_lead }}</p>
-
-    <div class="phases reveal">
-      <div class="phase is-active"><div class="phase-tag">Phase 0</div><h4>{{ t.p0_t }}</h4><p>{{ t.p0_d }}</p></div>
-      <div class="phase is-active"><div class="phase-tag">Phase 1</div><h4>{{ t.p1_t }}</h4><p>{{ t.p1_d }}</p></div>
-      <div class="phase"><div class="phase-tag">Phase 2</div><h4>{{ t.p2_t }}</h4><p>{{ t.p2_d }}</p></div>
-      <div class="phase"><div class="phase-tag">Phase 3</div><h4>{{ t.p3_t }}</h4><p>{{ t.p3_d }}</p></div>
-      <div class="phase"><div class="phase-tag">Phase 4</div><h4>{{ t.p4_t }}</h4><p>{{ t.p4_d }}</p></div>
-      <div class="phase"><div class="phase-tag">Phase 5</div><h4>{{ t.p5_t }}</h4><p>{{ t.p5_d }}</p></div>
-    </div>
+    <span class="eyebrow">{{ t.home_gen_eyebrow }}</span>
+    <h2>{{ t.about_gen_title }}</h2>
+    <p class="lead">{{ t.about_gen_lead }}</p>
+    <p style="margin-top:1.5rem">
+      <a class="btn btn--ghost" href="{{ url('about') }}">{{ t.home_gen_cta }}</a>
+    </p>
   </div>
 </div>
 
-<!-- Priority projects (first 3 from projects.json) -->
+<!-- Priority projects -->
 <div class="section">
   <div class="wrap">
     <span class="eyebrow">{{ t.home_proj_eyebrow }}</span>
@@ -68,7 +59,7 @@
       {% for p in projects[:3] %}
       <article class="project">
         <div class="project-top">
-          <span class="pill pill--gold">{{ t.proj_status_ind }}</span>
+          <span class="pill pill--gold">{{ p.category[lang] if p.category else t.proj_status_ind }}</span>
           <h3>{{ p.title[lang] }}</h3>
         </div>
         <div class="project-body">
@@ -83,9 +74,7 @@
     </div>
 
     <p style="margin-top:1.6rem">
-      <a class="btn btn--ghost" href="{{ url('programmes') if 'programmes' in nav|map(attribute='route')|list else '#' }}">
-        {{ t.cta_all_projects }}
-      </a>
+      <a class="btn btn--ghost" href="{{ url('programmes') }}">{{ t.cta_all_projects }}</a>
     </p>
   </div>
 </div>
@@ -100,37 +89,57 @@
         <p>{{ t.home_brick_lead }}</p>
       </div>
       <div class="hero-actions">
-        <a class="btn btn--gold" href="{{ url('brick') if 'brick' in nav|map(attribute='route')|list else '#' }}">
-          {{ t.home_brick_cta }}
-        </a>
+        <a class="btn btn--gold" href="{{ url('brick') }}">{{ t.home_brick_cta }}</a>
       </div>
     </div>
   </div>
 </div>
 
-<!-- Latest news (first 3 from news.json) -->
+<!-- Chairman's quote -->
 <div class="section">
+  <div class="wrap">
+    <div class="quote-block reveal">
+      <blockquote>{{ t.about_chair_quote }}</blockquote>
+      <div class="quote-attribution">
+        <strong>{{ t.about_chair_name }}</strong>
+        <span class="role">{{ t.about_chair_role }}</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Latest news -->
+<div class="section section--soft">
   <div class="wrap">
     <span class="eyebrow">{{ t.home_news_eyebrow }}</span>
     <h2>{{ t.home_news_title }}</h2>
 
     <div class="grid grid--3 reveal" style="margin-top:1.8rem">
       {% for item in news[:3] %}
-      <article class="card">
-        <span class="pill pill--navy">
-          {{ t.news_tag_draft if item.tag == 'draft' else t.news_tag_planned }}
-        </span>
-        <h3>{{ item.title[lang] }}</h3>
-        <p>{{ item.body[lang] }}</p>
-      </article>
+        {% include "partials/news-card.html" %}
       {% endfor %}
     </div>
 
     <p style="margin-top:1.6rem">
-      <a class="btn btn--ghost" href="{{ url('news') if 'news' in nav|map(attribute='route')|list else '#' }}">
-        {{ t.cta_all_news }}
-      </a>
+      <a class="btn btn--ghost" href="{{ url('news') }}">{{ t.cta_all_news }}</a>
     </p>
+  </div>
+</div>
+
+<!-- Final CTA -->
+<div class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <span class="eyebrow">{{ t.home_cta_eyebrow }}</span>
+        <h2>{{ t.home_cta_title }}</h2>
+        <p>{{ t.home_cta_lead }}</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="{{ url('give') }}">{{ t.cta_invest }}</a>
+        <a class="btn btn--on-dark" href="{{ url('case') }}">{{ t.cta_case }}</a>
+      </div>
+    </div>
   </div>
 </div>
 
