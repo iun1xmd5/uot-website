@@ -1,13 +1,174 @@
 {% extends "base.html" %}
 
 {% block content %}
+
+<!-- =========================================================
+     Intro
+     ========================================================= -->
 <div class="section">
   <div class="wrap">
-    <h1>{{ t['nav_' + page] }}</h1>
-    <p class="lead">{{ t.coming_soon }}</p>
-    <p style="margin-top:1.5rem">
-      <a class="btn btn--ghost" href="{{ url('home') }}">{{ t.nav_home }}</a>
-    </p>
+    <span class="eyebrow">{{ t.partners_eyebrow }}</span>
+    <h1>{{ t.partners_title }}</h1>
+    <p class="lead">{{ t.partners_lead }}</p>
   </div>
 </div>
+
+<!-- =========================================================
+     Six partner categories
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.partners_cat_eyebrow }}</span>
+    <h2>{{ t.partners_cat_title }}</h2>
+    <p class="lead">{{ t.partners_cat_lead }}</p>
+
+    <div class="grid grid--3 reveal" style="margin-top:2rem">
+      <div class="card">
+        <h3>{{ t.partners_cat1_t }}</h3>
+        <p>{{ t.partners_cat1_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.partners_cat2_t }}</h3>
+        <p>{{ t.partners_cat2_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.partners_cat3_t }}</h3>
+        <p>{{ t.partners_cat3_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.partners_cat4_t }}</h3>
+        <p>{{ t.partners_cat4_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.partners_cat5_t }}</h3>
+        <p>{{ t.partners_cat5_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.partners_cat6_t }}</h3>
+        <p>{{ t.partners_cat6_d }}</p>
+      </div>
+    </div>
+
+    <div class="notice reveal" style="margin-top:2rem;max-width:70ch">
+      <strong>{{ t.partners_note_t }}</strong>
+      {{ t.partners_note_d }}
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     How we work with partners
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.partners_how_eyebrow }}</span>
+    <h2>{{ t.partners_how_title }}</h2>
+    <p class="lead">{{ t.partners_how_lead }}</p>
+
+    <div class="grid grid--4 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.partners_how1_t }}</h3>
+        <p>{{ t.partners_how1_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.partners_how2_t }}</h3>
+        <p>{{ t.partners_how2_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.partners_how3_t }}</h3>
+        <p>{{ t.partners_how3_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.partners_how4_t }}</h3>
+        <p>{{ t.partners_how4_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     What partners can expect
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.partners_expect_eyebrow }}</span>
+    <h2>{{ t.partners_expect_title }}</h2>
+    <p class="lead">{{ t.partners_expect_lead }}</p>
+
+    <div class="grid grid--4 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.partners_expect1_t }}</h3>
+        <p>{{ t.partners_expect1_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.partners_expect2_t }}</h3>
+        <p>{{ t.partners_expect2_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.partners_expect3_t }}</h3>
+        <p>{{ t.partners_expect3_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.partners_expect4_t }}</h3>
+        <p>{{ t.partners_expect4_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     How to start
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.partners_stage_eyebrow }}</span>
+    <h2>{{ t.partners_stage_title }}</h2>
+    <p class="lead">{{ t.partners_stage_lead }}</p>
+
+    <div class="phases reveal" style="margin-top:2rem">
+      <div class="phase">
+        <div class="phase-tag">{{ t.partners_stage_label }} 1</div>
+        <h4>{{ t.partners_stage1_t }}</h4>
+        <p>{{ t.partners_stage1_d }}</p>
+      </div>
+      <div class="phase">
+        <div class="phase-tag">{{ t.partners_stage_label }} 2</div>
+        <h4>{{ t.partners_stage2_t }}</h4>
+        <p>{{ t.partners_stage2_d }}</p>
+      </div>
+      <div class="phase">
+        <div class="phase-tag">{{ t.partners_stage_label }} 3</div>
+        <h4>{{ t.partners_stage3_t }}</h4>
+        <p>{{ t.partners_stage3_d }}</p>
+      </div>
+      <div class="phase">
+        <div class="phase-tag">{{ t.partners_stage_label }} 4</div>
+        <h4>{{ t.partners_stage4_t }}</h4>
+        <p>{{ t.partners_stage4_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     CTA
+     ========================================================= -->
+<div class="section section--soft" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <span class="eyebrow">{{ t.partners_cta_eyebrow }}</span>
+        <h2>{{ t.partners_cta_title }}</h2>
+        <p>{{ t.partners_cta_lead }}</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--gold"
+           href="{{ url('contact') if 'contact' in nav|map(attribute='route')|list else '#' }}">{{ t.partners_cta_start }}</a>
+        <a class="btn btn--on-dark"
+           href="{{ url('case') if 'case' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_case }}</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 {% endblock %}
