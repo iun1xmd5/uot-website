@@ -1,13 +1,170 @@
 {% extends "base.html" %}
 
 {% block content %}
+
+<!-- =========================================================
+     Intro + stats
+     ========================================================= -->
 <div class="section">
   <div class="wrap">
-    <h1>{{ t['nav_' + page] }}</h1>
-    <p class="lead">{{ t.coming_soon }}</p>
-    <p style="margin-top:1.5rem">
-      <a class="btn btn--ghost" href="{{ url('home') }}">{{ t.nav_home }}</a>
-    </p>
+    <span class="eyebrow">{{ t.prog_eyebrow }}</span>
+    <h1>{{ t.prog_title }}</h1>
+    <p class="lead">{{ t.prog_lead }}</p>
+
+    <div class="stats reveal" style="margin-top:2.5rem">
+      <div class="stat"><div class="stat-num">6</div><div class="stat-label">{{ t.prog_stat1_label }}</div></div>
+      <div class="stat"><div class="stat-num">4</div><div class="stat-label">{{ t.prog_stat2_label }}</div></div>
+      <div class="stat"><div class="stat-num">4</div><div class="stat-label">{{ t.prog_stat3_label }}</div></div>
+      <div class="stat"><div class="stat-num">2027</div><div class="stat-label">{{ t.prog_stat4_label }}</div></div>
+    </div>
+
+    <div class="notice" style="margin-top:2rem;max-width:62ch">
+      <strong>{{ t.prog_draft_note_t }}</strong>
+      {{ t.prog_draft_note_d }}
+    </div>
   </div>
 </div>
+
+<!-- =========================================================
+     The portfolio
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.prog_portfolio_eyebrow }}</span>
+    <h2>{{ t.prog_portfolio_title }}</h2>
+    <p class="lead">{{ t.prog_portfolio_lead }}</p>
+
+    <div class="grid grid--2 reveal" style="margin-top:2rem">
+      {% for p in projects %}
+      <article class="project">
+        <div class="project-top">
+          <span class="pill pill--gold">
+            {{ p.category[lang] if p.category else t.proj_status_ind }}
+          </span>
+          <h3>{{ p.title[lang] }}</h3>
+        </div>
+        <div class="project-body">
+          <p>{{ p.desc[lang] }}</p>
+          <div class="project-meta">
+            <span>{{ t.proj_cost_label }}</span>
+            <strong>{{ p.cost }}</strong>
+          </div>
+          <p style="margin-top:1rem;margin-bottom:0">
+            <a class="btn btn--ghost btn--sm"
+               href="{{ url('give') if 'give' in nav|map(attribute='route')|list else '#' }}?designation=projects">{{ t.prog_support }}</a>
+          </p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     How the portfolio is built
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.prog_how_eyebrow }}</span>
+    <h2>{{ t.prog_how_title }}</h2>
+    <p class="lead">{{ t.prog_how_lead }}</p>
+
+    <div class="phases reveal" style="margin-top:2rem">
+      <div class="phase">
+        <div class="phase-tag">{{ t.prog_stage_label }} 1</div>
+        <h4>{{ t.prog_stage1_t }}</h4>
+        <p>{{ t.prog_stage1_d }}</p>
+      </div>
+      <div class="phase">
+        <div class="phase-tag">{{ t.prog_stage_label }} 2</div>
+        <h4>{{ t.prog_stage2_t }}</h4>
+        <p>{{ t.prog_stage2_d }}</p>
+      </div>
+      <div class="phase">
+        <div class="phase-tag">{{ t.prog_stage_label }} 3</div>
+        <h4>{{ t.prog_stage3_t }}</h4>
+        <p>{{ t.prog_stage3_d }}</p>
+      </div>
+      <div class="phase">
+        <div class="phase-tag">{{ t.prog_stage_label }} 4</div>
+        <h4>{{ t.prog_stage4_t }}</h4>
+        <p>{{ t.prog_stage4_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Prioritisation criteria
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.prog_crit_eyebrow }}</span>
+    <h2>{{ t.prog_crit_title }}</h2>
+    <p class="lead">{{ t.prog_crit_lead }}</p>
+
+    <div class="grid grid--4 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.prog_crit1_t }}</h3>
+        <p>{{ t.prog_crit1_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.prog_crit2_t }}</h3>
+        <p>{{ t.prog_crit2_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.prog_crit3_t }}</h3>
+        <p>{{ t.prog_crit3_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.prog_crit4_t }}</h3>
+        <p>{{ t.prog_crit4_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Submit a concept
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.prog_submit_eyebrow }}</span>
+    <h2>{{ t.prog_submit_title }}</h2>
+    <p class="lead">{{ t.prog_submit_lead }}</p>
+
+    <div class="grid grid--2 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.prog_submit1_t }}</h3>
+        <p>{{ t.prog_submit1_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.prog_submit2_t }}</h3>
+        <p>{{ t.prog_submit2_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     CTA
+     ========================================================= -->
+<div class="section section--soft" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <span class="eyebrow">{{ t.prog_cta_eyebrow }}</span>
+        <h2>{{ t.prog_cta_title }}</h2>
+        <p>{{ t.prog_cta_lead }}</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--gold"
+           href="{{ url('give') if 'give' in nav|map(attribute='route')|list else '#' }}?designation=projects">{{ t.prog_cta_fund }}</a>
+        <a class="btn btn--on-dark"
+           href="{{ url('case') if 'case' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_case }}</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 {% endblock %}

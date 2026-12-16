@@ -1,6 +1,7 @@
 [
   {
     "id": "lecture-theatre",
+    "category": {"en": "Teaching", "sw": "Ufundishaji"},
     "title": {"en": "Lecture Theatre & Learning Block", "sw": "Ukumbi wa Mihadhara na Jengo la Kujifunzia"},
     "desc": {"en": "General-purpose teaching space with flexible rooms, a tiered lecture theatre and student common areas.", "sw": "Nafasi ya kufundishia yenye vyumba vinavyobadilika, ukumbi wa mihadhara na maeneo ya wanafunzi."},
     "cost": "TZS —",
@@ -8,6 +9,7 @@
   },
   {
     "id": "library",
+    "category": {"en": "Learning", "sw": "Mafunzo"},
     "title": {"en": "Library & Digital Learning Centre", "sw": "Maktaba na Kituo cha Kujifunza Kidijitali"},
     "desc": {"en": "Physical collection, quiet study, e-learning studio and a reliable internet backbone for staff and students.", "sw": "Mkusanyiko wa vitabu, sehemu tulivu ya kusoma, studio ya e-learning na mtandao wa kuaminika."},
     "cost": "TZS —",
@@ -15,6 +17,7 @@
   },
   {
     "id": "labs",
+    "category": {"en": "Research", "sw": "Utafiti"},
     "title": {"en": "Science & Innovation Laboratories", "sw": "Maabara za Sayansi na Ubunifu"},
     "desc": {"en": "Teaching laboratories for biology, chemistry and computing, with shared equipment and safe waste handling.", "sw": "Maabara za kufundishia baiolojia, kemia na kompyuta, pamoja na vifaa vya pamoja na usimamizi salama wa taka."},
     "cost": "TZS —",
@@ -22,6 +25,7 @@
   },
   {
     "id": "residences",
+    "category": {"en": "Student life", "sw": "Maisha ya Wanafunzi"},
     "title": {"en": "Student Residences", "sw": "Makazi ya Wanafunzi"},
     "desc": {"en": "Safe, affordable accommodation for students, particularly those travelling from outside Tarime.", "sw": "Makazi salama na ya gharama nafuu kwa wanafunzi, hasa wanaosafiri kutoka nje ya Tarime."},
     "cost": "TZS —",
@@ -29,6 +33,7 @@
   },
   {
     "id": "ict",
+    "category": {"en": "Digital", "sw": "Kidijitali"},
     "title": {"en": "ICT & Connectivity Infrastructure", "sw": "Miundombinu ya TEHAMA na Muunganisho"},
     "desc": {"en": "Campus network, computer laboratories, student information system and connectivity for teaching and administration.", "sw": "Mtandao wa chuo, maabara za kompyuta, mfumo wa taarifa za wanafunzi na muunganisho wa kufundisha na utawala."},
     "cost": "TZS —",
@@ -36,6 +41,7 @@
   },
   {
     "id": "water",
+    "category": {"en": "Access", "sw": "Ufikiaji"},
     "title": {"en": "Water, Sanitation & Campus Access", "sw": "Maji, Usafi na Ufikiaji wa Chuo"},
     "desc": {"en": "Water supply, sanitation facilities, internal access roads and site drainage — the essentials of a safe campus.", "sw": "Ugavi wa maji, vifaa vya usafi, barabara za ndani na mifereji — misingi ya chuo salama."},
     "cost": "TZS —",
