@@ -1,13 +1,270 @@
 {% extends "base.html" %}
 
 {% block content %}
+
+<!-- =========================================================
+     Intro + stats
+     ========================================================= -->
 <div class="section">
   <div class="wrap">
-    <h1>{{ t['nav_' + page] }}</h1>
-    <p class="lead">{{ t.coming_soon }}</p>
-    <p style="margin-top:1.5rem">
-      <a class="btn btn--ghost" href="{{ url('home') }}">{{ t.nav_home }}</a>
+    <span class="eyebrow">{{ t.case_eyebrow }}</span>
+    <h1>{{ t.case_title }}</h1>
+    <p class="lead">{{ t.case_lead }}</p>
+
+    <div class="stats reveal" style="margin-top:2.5rem">
+      <div class="stat"><div class="stat-num">2027</div><div class="stat-label">{{ t.case_stat1_label }}</div></div>
+      <div class="stat"><div class="stat-num">4th</div><div class="stat-label">{{ t.case_stat2_label }}</div></div>
+      <div class="stat"><div class="stat-num">5</div><div class="stat-label">{{ t.case_stat3_label }}</div></div>
+      <div class="stat"><div class="stat-num">20</div><div class="stat-label">{{ t.case_stat4_label }}</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     The need
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.case_need_eyebrow }}</span>
+    <h2>{{ t.case_need_title }}</h2>
+    <p class="lead">{{ t.case_need_lead }}</p>
+
+    <div class="grid grid--3 reveal" style="margin-top:2rem">
+      <div class="card">
+        <h3>{{ t.need1_t }}</h3>
+        <p>{{ t.need1_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.need2_t }}</h3>
+        <p>{{ t.need2_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.need3_t }}</h3>
+        <p>{{ t.need3_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     The model — investor framing
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.case_model_eyebrow }}</span>
+    <h2>{{ t.case_model_title }}</h2>
+    <p class="lead">{{ t.case_model_lead }}</p>
+
+    <div class="grid grid--3 reveal" style="margin-top:2rem">
+      <div class="card">
+        <h3>{{ t.case_model1_t }}</h3>
+        <p>{{ t.case_model1_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.case_model2_t }}</h3>
+        <p>{{ t.case_model2_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.case_model3_t }}</h3>
+        <p>{{ t.case_model3_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Why now
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.case_now_eyebrow }}</span>
+    <h2>{{ t.case_now_title }}</h2>
+    <p class="lead">{{ t.case_now_lead }}</p>
+
+    <div class="grid grid--4 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.now1_t }}</h3>
+        <p>{{ t.now1_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.now2_t }}</h3>
+        <p>{{ t.now2_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.now3_t }}</h3>
+        <p>{{ t.now3_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.now4_t }}</h3>
+        <p>{{ t.now4_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     What your investment builds
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.case_build_eyebrow }}</span>
+    <h2>{{ t.case_build_title }}</h2>
+    <p class="lead">{{ t.case_build_lead }}</p>
+
+    <div class="grid grid--2 reveal" style="margin-top:2rem">
+      {% for p in projects[:4] %}
+      <article class="project">
+        <div class="project-top">
+          <span class="pill pill--gold">{{ t.proj_status_ind }}</span>
+          <h3>{{ p.title[lang] }}</h3>
+        </div>
+        <div class="project-body">
+          <p>{{ p.desc[lang] }}</p>
+          <div class="project-meta">
+            <span>{{ t.proj_cost_label }}</span>
+            <strong>{{ p.cost }}</strong>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+
+    <p style="margin-top:1.6rem">
+      <a class="btn btn--ghost"
+         href="{{ url('programmes') if 'programmes' in nav|map(attribute='route')|list else '#' }}">{{ t.case_build_more }}</a>
     </p>
   </div>
 </div>
+
+<!-- =========================================================
+     What your investment achieves
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.case_impact_eyebrow }}</span>
+    <h2>{{ t.case_impact_title }}</h2>
+    <p class="lead">{{ t.case_impact_lead }}</p>
+
+    <div class="grid grid--4 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.impact1_t }}</h3>
+        <p>{{ t.impact1_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.impact2_t }}</h3>
+        <p>{{ t.impact2_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.impact3_t }}</h3>
+        <p>{{ t.impact3_d }}</p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.impact4_t }}</h3>
+        <p>{{ t.impact4_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Investment tiers
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.case_tiers_eyebrow }}</span>
+    <h2>{{ t.case_tiers_title }}</h2>
+    <p class="lead">{{ t.case_tiers_lead }}</p>
+
+    <div class="grid grid--4 reveal" style="margin-top:2rem">
+      <div class="card">
+        <span class="pill pill--gold">{{ t.case_tier1_t }}</span>
+        <h3 style="font-family:var(--font-display);font-size:1.7rem;color:var(--navy)">{{ t.case_tier1_amt }}</h3>
+        <p>{{ t.case_tier1_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm btn--block"
+             href="{{ url('give') }}?amount=5000">{{ t.brick_choose }}</a>
+        </p>
+      </div>
+      <div class="card">
+        <span class="pill pill--gold">{{ t.case_tier2_t }}</span>
+        <h3 style="font-family:var(--font-display);font-size:1.7rem;color:var(--navy)">{{ t.case_tier2_amt }}</h3>
+        <p>{{ t.case_tier2_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm btn--block"
+             href="{{ url('give') }}?amount=25000">{{ t.brick_choose }}</a>
+        </p>
+      </div>
+      <div class="card">
+        <span class="pill pill--gold">{{ t.case_tier3_t }}</span>
+        <h3 style="font-family:var(--font-display);font-size:1.7rem;color:var(--navy)">{{ t.case_tier3_amt }}</h3>
+        <p>{{ t.case_tier3_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm btn--block"
+             href="{{ url('give') }}?amount=100000">{{ t.brick_choose }}</a>
+        </p>
+      </div>
+      <div class="card">
+        <span class="pill pill--gold">{{ t.case_tier4_t }}</span>
+        <h3 style="font-family:var(--font-display);font-size:1.7rem;color:var(--navy)">{{ t.case_tier4_amt }}</h3>
+        <p>{{ t.case_tier4_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm btn--block"
+             href="{{ url('give') }}?amount=500000">{{ t.brick_choose }}</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="notice" style="margin-top:2rem">
+      <strong>{{ t.case_tiers_note_t }}</strong>
+      {{ t.case_tiers_note_d }}
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Accountability
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.give_acc_eyebrow }}</span>
+    <h2>{{ t.give_acc_title }}</h2>
+
+    <div class="grid grid--3 reveal" style="margin-top:2rem">
+      <div class="card">
+        <h3>{{ t.give_acc1_t }}</h3>
+        <p>{{ t.give_acc1_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.give_acc2_t }}</h3>
+        <p>{{ t.give_acc2_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.give_acc3_t }}</h3>
+        <p>{{ t.give_acc3_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     CTA
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <span class="eyebrow">{{ t.case_cta_eyebrow }}</span>
+        <h2>{{ t.case_cta_title }}</h2>
+        <p>{{ t.case_cta_lead }}</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--gold"
+           href="{{ url('give') if 'give' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_invest }}</a>
+        <a class="btn btn--on-dark"
+           href="{{ url('contact') if 'contact' in nav|map(attribute='route')|list else '#' }}">{{ t.nav_contact }}</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 {% endblock %}
