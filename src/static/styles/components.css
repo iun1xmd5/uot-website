@@ -143,6 +143,7 @@
   content:"";position:absolute;right:-60px;top:-60px;
   width:260px;height:260px;border-radius:50%;
   background:radial-gradient(circle,rgba(184,134,11,.4),transparent 70%);
+  pointer-events:none;
 }
 .cta-band h2{color:#fff;margin-bottom:.3em;font-size:clamp(1.4rem,2.6vw,1.95rem)}
 .cta-band p{color:#c9d6e8;margin:0;max-width:52ch}
