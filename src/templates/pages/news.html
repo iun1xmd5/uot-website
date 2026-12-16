@@ -22,16 +22,9 @@
     <h2>{{ t.news_tl_title }}</h2>
     <p class="lead">{{ t.news_tl_lead }}</p>
 
-    <div class="timeline reveal" style="margin-top:2rem">
+       <div class="timeline reveal" style="margin-top:2rem">
       {% for item in news %}
-      <div class="tl-item">
-        <div class="tl-date">{{ item.date[lang] }}</div>
-        <span class="pill pill--navy">
-          {{ t.news_tag_draft if item.tag == 'draft' else t.news_tag_planned }}
-        </span>
-        <h3>{{ item.title[lang] }}</h3>
-        <p>{{ item.body[lang] }}</p>
-      </div>
+        {% include "partials/news-item.html" %}
       {% endfor %}
     </div>
   </div>

@@ -1,0 +1,10 @@
+{# Timeline item — rendered inside a {% for item in news %} loop. #}
+{# Expects context: item, lang, t #}
+<div class="tl-item">
+  <div class="tl-date">{{ item.date[lang] }}</div>
+  <span class="pill pill--navy">
+    {{ t.news_tag_draft if item.tag == 'draft' else t.news_tag_planned }}
+  </span>
+  <h3>{{ item.title[lang] }}</h3>
+  <p>{{ item.body[lang] }}</p>
+</div>
