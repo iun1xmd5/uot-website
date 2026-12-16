@@ -559,6 +559,40 @@
   "partners_cta_title": "Become a partner",
   "partners_cta_lead": "Whether you represent a foundation, a company, a government agency or simply believe in what UoT is building — we would welcome a conversation.",
   "partners_cta_start": "Email the team",
+  
+  
+  "title_news": "News & Events — University of Tarime",
+  "desc_news": "Milestones from the UoT implementation roadmap — updates from the Task Force Team on website, campaigns, governance and delivery.",
+
+  "news_eyebrow": "News & Events",
+  "news_title": "Updates from the Task Force Team",
+  "news_lead": "Milestones from the implementation roadmap, campaign announcements and decisions from EXCOM. Everything published here is on the record.",
+
+  "news_tl_eyebrow": "The road so far",
+  "news_tl_title": "Roadmap milestones",
+  "news_tl_lead": "Updates ordered by phase. Entries marked 'Planned' are forthcoming; entries marked 'Draft' reflect work already tabled with EXCOM.",
+
+  "news_types_eyebrow": "What we publish",
+  "news_types_title": "Three kinds of updates",
+  "news_types_lead": "Everything on this page falls into one of three categories.",
+  "news_types1_t": "Roadmap milestones",
+  "news_types1_d": "Progress against the 12-month implementation plan — what has been delivered, what is in progress, what is next.",
+  "news_types2_t": "Campaign news",
+  "news_types2_d": "Announcements from the Buy a Brick campaign, the Case for Support launch, and any donor-facing updates.",
+  "news_types3_t": "Governance",
+  "news_types3_d": "Decisions from EXCOM — approvals, thresholds, policy decisions and quarterly dashboard summaries.",
+
+  "news_follow_eyebrow": "Stay informed",
+  "news_follow_title": "How to follow UoT",
+  "news_follow_lead": "There is no public newsletter yet. These are the two reliable ways to keep up with progress.",
+  "news_follow1_t": "Direct updates",
+  "news_follow1_d": "Email resource@uot.act.tz to be added to the updates list. You will receive milestone emails when something substantive happens — not weekly bulletins.",
+  "news_follow2_t": "Ask us anything",
+  "news_follow2_d": "Questions about a specific update, or about the University's progress? The Contact page routes every enquiry to the right person on the Task Force Team.",
+
+  "news_cta_eyebrow": "Turn updates into action",
+  "news_cta_title": "Be part of the next milestone",
+  "news_cta_lead": "Every milestone on this page has been made possible by contributions of time, expertise and money. Add yours.",
 
   "footer_blurb": "University of Tarime — a community-owned, not-for-profit, AI-enabled entrepreneurial university being established in Tarime, Mara, Tanzania. Established 2027.",
   "footer_explore": "Explore",

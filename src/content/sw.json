@@ -559,6 +559,40 @@
   "partners_cta_title": "Kuwa mshirika",
   "partners_cta_lead": "Iwe unawakilisha msingi, kampuni, wakala wa serikali au unaamini tu katika kile UoT inachojenga — tungekaribisha mazungumzo.",
   "partners_cta_start": "Tuma barua pepe",
+  
+  
+  "title_news": "Habari na Matukio — Chuo Kikuu cha Tarime",
+  "desc_news": "Hatua muhimu kutoka ramani ya utekelezaji ya UoT — taarifa kutoka Kikosi Kazi kuhusu tovuti, kampeni, utawala na utekelezaji.",
+
+  "news_eyebrow": "Habari na Matukio",
+  "news_title": "Taarifa kutoka Kikosi Kazi",
+  "news_lead": "Hatua muhimu kutoka ramani ya utekelezaji, matangazo ya kampeni na maamuzi kutoka EXCOM. Kila kinachochapishwa hapa ni kwenye kumbukumbu.",
+
+  "news_tl_eyebrow": "Njia hadi sasa",
+  "news_tl_title": "Hatua za ramani",
+  "news_tl_lead": "Taarifa zilizopangwa kwa awamu. Vipengele vilivyoandikwa 'Imepangwa' vinakuja; vilivyoandikwa 'Rasimu' vinaonyesha kazi iliyowasilishwa kwa EXCOM.",
+
+  "news_types_eyebrow": "Tunachochapisha",
+  "news_types_title": "Aina tatu za taarifa",
+  "news_types_lead": "Kila kitu kwenye ukurasa huu kiko katika moja ya makundi matatu.",
+  "news_types1_t": "Hatua za ramani",
+  "news_types1_d": "Maendeleo dhidi ya mpango wa utekelezaji wa miezi 12 — kile kilichotekelezwa, kinachoendelea, na kijacho.",
+  "news_types2_t": "Habari za kampeni",
+  "news_types2_d": "Matangazo kutoka kampeni ya Nunua Toofali, uzinduzi wa Kesi ya Msaada, na taarifa zozote zinazowahusu wafadhili.",
+  "news_types3_t": "Utawala",
+  "news_types3_d": "Maamuzi ya EXCOM — idhini, viwango, maamuzi ya sera na muhtasari wa dashibodi ya kila robo mwaka.",
+
+  "news_follow_eyebrow": "Endelea kufuatilia",
+  "news_follow_title": "Jinsi ya kufuatilia UoT",
+  "news_follow_lead": "Bado hakuna jarida la umma. Hizi ni njia mbili za kuaminika za kufuatilia maendeleo.",
+  "news_follow1_t": "Taarifa za moja kwa moja",
+  "news_follow1_d": "Tuma barua pepe resource@uot.act.tz ili kuongezwa kwenye orodha ya taarifa. Utapokea barua pepe za hatua muhimu wakati kitu kikubwa kinatokea — si kila wiki.",
+  "news_follow2_t": "Tuulize chochote",
+  "news_follow2_d": "Maswali kuhusu taarifa mahususi, au kuhusu maendeleo ya Chuo? Ukurasa wa Wasiliana unaelekeza kila swali kwa mtu sahihi kwenye Kikosi Kazi.",
+
+  "news_cta_eyebrow": "Geuza taarifa kuwa hatua",
+  "news_cta_title": "Kuwa sehemu ya hatua inayofuata",
+  "news_cta_lead": "Kila hatua kwenye ukurasa huu imewezekana kwa michango ya muda, utaalamu na fedha. Ongeza yako.",
 
   "footer_blurb": "Chuo Kikuu cha Tarime — chuo kinachomilikiwa na jamii, kisichotafuta faida, kijasiriamali kinachotumia AI, kinachojengwa Tarime, Mara, Tanzania. Kilianzishwa 2027.",
   "footer_explore": "Gundua",

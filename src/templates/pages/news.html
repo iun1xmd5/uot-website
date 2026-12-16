@@ -1,13 +1,116 @@
 {% extends "base.html" %}
 
 {% block content %}
+
+<!-- =========================================================
+     Intro
+     ========================================================= -->
 <div class="section">
   <div class="wrap">
-    <h1>{{ t['nav_' + page] }}</h1>
-    <p class="lead">{{ t.coming_soon }}</p>
-    <p style="margin-top:1.5rem">
-      <a class="btn btn--ghost" href="{{ url('home') }}">{{ t.nav_home }}</a>
-    </p>
+    <span class="eyebrow">{{ t.news_eyebrow }}</span>
+    <h1>{{ t.news_title }}</h1>
+    <p class="lead">{{ t.news_lead }}</p>
   </div>
 </div>
+
+<!-- =========================================================
+     Full timeline
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.news_tl_eyebrow }}</span>
+    <h2>{{ t.news_tl_title }}</h2>
+    <p class="lead">{{ t.news_tl_lead }}</p>
+
+    <div class="timeline reveal" style="margin-top:2rem">
+      {% for item in news %}
+      <div class="tl-item">
+        <div class="tl-date">{{ item.date[lang] }}</div>
+        <span class="pill pill--navy">
+          {{ t.news_tag_draft if item.tag == 'draft' else t.news_tag_planned }}
+        </span>
+        <h3>{{ item.title[lang] }}</h3>
+        <p>{{ item.body[lang] }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     What we publish
+     ========================================================= -->
+<div class="section">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.news_types_eyebrow }}</span>
+    <h2>{{ t.news_types_title }}</h2>
+    <p class="lead">{{ t.news_types_lead }}</p>
+
+    <div class="grid grid--3 reveal" style="margin-top:2rem">
+      <div class="card">
+        <h3>{{ t.news_types1_t }}</h3>
+        <p>{{ t.news_types1_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.news_types2_t }}</h3>
+        <p>{{ t.news_types2_d }}</p>
+      </div>
+      <div class="card">
+        <h3>{{ t.news_types3_t }}</h3>
+        <p>{{ t.news_types3_d }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     Stay informed
+     ========================================================= -->
+<div class="section section--soft">
+  <div class="wrap">
+    <span class="eyebrow">{{ t.news_follow_eyebrow }}</span>
+    <h2>{{ t.news_follow_title }}</h2>
+    <p class="lead">{{ t.news_follow_lead }}</p>
+
+    <div class="grid grid--2 reveal" style="margin-top:2rem">
+      <div class="card card--flat">
+        <h3>{{ t.news_follow1_t }}</h3>
+        <p>{{ t.news_follow1_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm" href="mailto:resource@uot.act.tz">resource@uot.act.tz</a>
+        </p>
+      </div>
+      <div class="card card--flat">
+        <h3>{{ t.news_follow2_t }}</h3>
+        <p>{{ t.news_follow2_d }}</p>
+        <p style="margin-top:1.2rem">
+          <a class="btn btn--ghost btn--sm"
+             href="{{ url('contact') if 'contact' in nav|map(attribute='route')|list else '#' }}">{{ t.nav_contact }}</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     CTA
+     ========================================================= -->
+<div class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <span class="eyebrow">{{ t.news_cta_eyebrow }}</span>
+        <h2>{{ t.news_cta_title }}</h2>
+        <p>{{ t.news_cta_lead }}</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--gold"
+           href="{{ url('give') if 'give' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_invest }}</a>
+        <a class="btn btn--on-dark"
+           href="{{ url('case') if 'case' in nav|map(attribute='route')|list else '#' }}">{{ t.cta_case }}</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 {% endblock %}
