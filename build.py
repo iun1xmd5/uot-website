@@ -19,21 +19,30 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 ROOT = Path(__file__).parent
 SRC = ROOT / "src"
 OUT = ROOT / "_site"
-DOMAIN = "uot.act.tz"
-BASE = os.environ.get("SITE_BASE", "").rstrip("/")   # "" for production, "/uot-website" for Pages
+DOMAIN = "uot.ac.tz"
+BASE = os.environ.get("SITE_BASE", "").rstrip("/")  # "" for production, "/uot-website" for Pages
+
+# Desired navigation and sitemap order. Any newly added page template
+# not listed here is appended alphabetically after these.
+NAV_ORDER = [
+    "home", "about", "programmes", "case", "give",
+    "brick", "news", "partners", "contact",
+]
+
 
 def load_json(path):
     return json.loads((ROOT / path).read_text(encoding="utf-8"))
 
 
+def page_url(route, lang, routes):
+    slug = routes[route][lang]
+    if lang == "en":
+        return f"/{slug}.html" if slug else "/"
+    return f"/sw/{slug}.html" if slug else "/sw/"
+
+
 def build_sitemap(routes, pages, domain):
     """Generate sitemap.xml from routes.json — only for pages that exist."""
-    def page_url(route, lang):
-        slug = routes[route][lang]
-        if lang == "en":
-            return f"/{slug}.html" if slug else "/"
-        return f"/sw/{slug}.html" if slug else "/sw/"
-
     priorities = {
         "home": "1.0", "case": "0.9", "give": "0.9",
         "about": "0.8", "programmes": "0.8", "brick": "0.8",
@@ -47,8 +56,8 @@ def build_sitemap(routes, pages, domain):
     ]
 
     for route in pages:
-        en = f"https://{domain}{page_url(route, 'en')}"
-        sw = f"https://{domain}{page_url(route, 'sw')}"
+        en = f"https://{domain}{page_url(route, 'en', routes)}"
+        sw = f"https://{domain}{page_url(route, 'sw', routes)}"
         prio = priorities.get(route, "0.5")
         for loc in (en, sw):
             lines.append("  <url>")
@@ -68,8 +77,10 @@ def build():
         shutil.rmtree(OUT)
     OUT.mkdir()
 
-    # ---------- Auto-discover built pages ----------
-    PAGES = sorted(p.stem for p in (SRC / "templates" / "pages").glob("*.html"))
+    # ---------- Auto-discover built pages, preserving NAV_ORDER first ----------
+    discovered = sorted(p.stem for p in (SRC / "templates" / "pages").glob("*.html"))
+    PAGES = [p for p in NAV_ORDER if p in discovered]
+    PAGES += [p for p in discovered if p not in NAV_ORDER]
     print(f"  pages: {', '.join(PAGES)}")
 
     env = Environment(
@@ -84,12 +95,6 @@ def build():
                     for lang in ("en", "sw")}
     projects = load_json("src/content/projects.json")
     news = load_json("src/content/news.json")
-
-    def page_url(route, lang):
-        slug = routes[route][lang]
-        if lang == "en":
-            return f"/{slug}.html" if slug else "/"
-        return f"/sw/{slug}.html" if slug else "/sw/"
 
     # ---------- Render every existing page in every language ----------
     for lang in ("en", "sw"):
@@ -106,12 +111,11 @@ def build():
                 "t": t,
                 "nav": [{"route": r} for r in PAGES],
                 "base": BASE,
-                "url": lambda r, _l=lang: BASE + page_url(r, _l),
-                "lang_swap_url": BASE + page_url(page, other),
-
-                "canonical": f"https://{DOMAIN}{page_url(page, lang)}",
-                "alt_en": f"https://{DOMAIN}{page_url(page, 'en')}",
-                "alt_sw": f"https://{DOMAIN}{page_url(page, 'sw')}",
+                "url": lambda r, _l=lang: BASE + page_url(r, _l, routes),
+                "lang_swap_url": BASE + page_url(page, other, routes),
+                "canonical": f"https://{DOMAIN}{page_url(page, lang, routes)}",
+                "alt_en": f"https://{DOMAIN}{page_url(page, 'en', routes)}",
+                "alt_sw": f"https://{DOMAIN}{page_url(page, 'sw', routes)}",
                 "projects": projects,
                 "news": news,
                 "meta": {
