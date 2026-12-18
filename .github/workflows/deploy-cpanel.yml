@@ -1,4 +1,4 @@
-name: Deploy to cPanel (uot.act.tz)
+name: Deploy to cPanel (uot.ac.tz)
 
 on:
   push:
